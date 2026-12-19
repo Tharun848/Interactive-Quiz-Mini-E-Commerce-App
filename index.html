@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Mini Shop</h1>
+    <button id="cart-toggle">Cart (<span id="cart-count">0</span>)</button>
+  </header>
+
+  <main>
+    <section>
+      <h2>Products</h2>
+      <div id="catalogue" class="grid"></div>
+    </section>
+
+    <section id="cart-section">
+      <h2>Your Cart</h2>
+      <div id="cart"></div>
+    </section>
+  </main>
+
+  <dialog id="checkout-dialog">
+    <h2>Checkout Preview</h2>
+    <p class="demo-note">This is a demonstration only. No payment is taken.</p>
+    <div id="summary"></div>
+    <button id="close-dialog">Close</button>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
